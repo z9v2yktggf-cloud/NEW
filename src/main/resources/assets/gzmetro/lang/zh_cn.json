@@ -1,0 +1,18 @@
+{
+  "block.gzmetro.wall_line1": "广州地铁1号线墙砖",
+  "block.gzmetro.wall_line2": "广州地铁2号线墙砖",
+  "block.gzmetro.wall_line3": "广州地铁3号线墙砖",
+  "block.gzmetro.wall_line5": "广州地铁5号线墙砖",
+  "block.gzmetro.wall_line8": "广州地铁8号线墙砖",
+  "block.gzmetro.wall_line18": "广州地铁18号线墙砖",
+  "block.gzmetro.wall_line22": "广州地铁22号线墙砖",
+  "block.gzmetro.sign_line1": "广州地铁1号线站名牌",
+  "block.gzmetro.sign_line2": "广州地铁2号线站名牌",
+  "block.gzmetro.sign_line3": "广州地铁3号线站名牌",
+  "block.gzmetro.sign_line5": "广州地铁5号线站名牌",
+  "block.gzmetro.sign_line8": "广州地铁8号线站名牌",
+  "block.gzmetro.sign_line18": "广州地铁18号线站名牌",
+  "block.gzmetro.sign_line22": "广州地铁22号线站名牌",
+  "block.gzmetro.platform_door": "广州地铁站台屏蔽门",
+  "block.gzmetro.guide_arrow": "广州地铁导向箭头牌"
+}

@@ -1,0 +1,19 @@
+{
+  "itemGroup.gzmetro": "Guangzhou Metro",
+  "block.gzmetro.wall_line1": "Line 1 Wall Tile",
+  "block.gzmetro.wall_line2": "Line 2 Wall Tile",
+  "block.gzmetro.wall_line3": "Line 3 Wall Tile",
+  "block.gzmetro.wall_line5": "Line 5 Wall Tile",
+  "block.gzmetro.wall_line8": "Line 8 Wall Tile",
+  "block.gzmetro.wall_line18": "Line 18 Wall Tile",
+  "block.gzmetro.wall_line22": "Line 22 Wall Tile",
+  "block.gzmetro.sign_line1": "Line 1 Station Sign",
+  "block.gzmetro.sign_line2": "Line 2 Station Sign",
+  "block.gzmetro.sign_line3": "Line 3 Station Sign",
+  "block.gzmetro.sign_line5": "Line 5 Station Sign",
+  "block.gzmetro.sign_line8": "Line 8 Station Sign",
+  "block.gzmetro.sign_line18": "Line 18 Station Sign",
+  "block.gzmetro.sign_line22": "Line 22 Station Sign",
+  "block.gzmetro.platform_door": "Platform Screen Door",
+  "block.gzmetro.guide_arrow": "Directional Arrow Sign"
+}

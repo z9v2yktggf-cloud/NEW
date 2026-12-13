@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MIM",
+    "MMM"
+  ],
+  "key": {
+    "M": { "item": "minecraft:iron_block" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "id": "gzmetro:wall_line1", "count": 8 }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "gzmetro",
+  "version": "${version}",
+  "name": "Guangzhou Metro Deco",
+  "description": "广州地铁风格装饰方块（新式线路色墙砖 / 站名牌 / 屏蔽门 / 导向牌），适配 MTR 4.0.x",
+  "authors": [
+    "Yuanbao"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.gzmetro.GzMetro"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "mtr": ">=4.0.0"
+  }
+}

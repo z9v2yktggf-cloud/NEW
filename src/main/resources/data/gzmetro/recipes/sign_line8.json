@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MIM",
+    "MMM"
+  ],
+  "key": {
+    "M": { "item": "minecraft:glass" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "id": "gzmetro:sign_line8", "count": 8 }
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "gzmetro:wall_line1",
+    "gzmetro:wall_line2",
+    "gzmetro:wall_line3",
+    "gzmetro:wall_line5",
+    "gzmetro:wall_line8",
+    "gzmetro:wall_line18",
+    "gzmetro:wall_line22",
+    "gzmetro:sign_line1",
+    "gzmetro:sign_line2",
+    "gzmetro:sign_line3",
+    "gzmetro:sign_line5",
+    "gzmetro:sign_line8",
+    "gzmetro:sign_line18",
+    "gzmetro:sign_line22",
+    "gzmetro:platform_door",
+    "gzmetro:guide_arrow"
+  ]
+}
