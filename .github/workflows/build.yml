@@ -22,13 +22,10 @@ jobs:
           java-version: '17'
           distribution: 'microsoft'
 
-      - name: 安装 Gradle 8.7
-        uses: gradle/actions/setup-gradle@v3
-        with:
-          gradle-version: 8.7
-
       - name: 编译模组
-        run: gradle build --no-daemon --refresh-dependencies --stacktrace
+        run: |
+    chmod +x gradlew
+    ./gradlew build --no-daemon --refresh-dependencies --stacktrace
 
       - name: 上传 jar 产物
         uses: actions/upload-artifact@v4
