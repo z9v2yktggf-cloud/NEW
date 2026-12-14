@@ -28,11 +28,14 @@ jobs:
         run: |
           if [ -f gen_textures.py ]; then python gen_textures.py; fi
 
+      - name: 生成 Gradle Wrapper（本地也需要跑一次这个）
+        run: gradle wrapper --gradle-version 8.12
+
+      - name: 给 gradlew 执行权限
+        run: chmod +x gradlew
+
       - name: 构建模组
-        uses: gradle/gradle-build-action@v3
-        with:
-          gradle-version: 8.8
-          arguments: clean build --no-daemon --stacktrace
+        run: ./gradlew clean build --no-daemon --stacktrace
 
       - name: 上传 jar 产物
         uses: actions/upload-artifact@v4
